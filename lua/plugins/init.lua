@@ -1,11 +1,16 @@
 return {
-  {
-    "mfussenegger/nvim-dap",
-  },
+  -- {
+  --   "mfussenegger/nvim-dap",
+  -- },
   {
     "stevearc/conform.nvim",
     event = "BufWritePre", -- uncomment for format on save
     opts = require "configs.conform",
+  },
+  {
+    "stevearc/dressing.nvim",
+    lazy = false,
+    opts = {},
   },
 
   -- These are some examples, uncomment them if you want to see them work!
@@ -52,17 +57,32 @@ return {
       },
     },
   },
+  -- {
+  --   "github/copilot.vim",
+  --   event = "BufEnter",
+  -- },
   {
-    "nvim-flutter/flutter-tools.nvim",
-    dependencies = {
-      "nvim-lua/plenary.nvim",
-      "stevearc/dressing.nvim", -- optional for vim.ui.select
-    },
-    ft = "dart",
+    "zbirenbaum/copilot.lua",
+    event = "InsertEnter",
     config = function()
-      require "configs.flutter-tools"
+      require "configs.copilot"
     end,
   },
+  -- {
+  --   "Exafunction/windsurf.vim",
+  --   event = "BufEnter",
+  -- },
+  -- {
+  --   "nvim-flutter/flutter-tools.nvim",
+  --   dependencies = {
+  --     "nvim-lua/plenary.nvim",
+  --     "stevearc/dressing.nvim", -- optional for vim.ui.select
+  --   },
+  --   ft = "dart",
+  --   config = function()
+  --     require "configs.flutter-tools"
+  --   end,
+  -- },
   {
     "famiu/bufdelete.nvim",
     lazy = false,

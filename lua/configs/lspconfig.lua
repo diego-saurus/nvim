@@ -1,6 +1,17 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls", "tailwindcss", "ts_ls", "vue_ls" }
+local servers = {
+  -- "html",
+  -- "cssls",
+  "tailwindcss",
+  -- "biome",
+  "ts_ls",
+  "vue_ls",
+  "jsonls",
+  "eslint",
+  "astro",
+  -- "dartls",
+}
 
 vim.lsp.config("ts_ls", {
   init_options = {
@@ -14,6 +25,14 @@ vim.lsp.config("ts_ls", {
     },
   },
   filetypes = { "typescript", "javascript", "javascriptreact", "typescriptreact", "vue" },
+})
+
+vim.lsp.config("tailwindcss", {
+  settings = {
+    tailwindCSS = {
+      classFunctions = { "clsx", "cn", "cva", "tv" },
+    },
+  },
 })
 
 vim.lsp.enable(servers)
