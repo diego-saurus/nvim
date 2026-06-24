@@ -2,8 +2,12 @@ require("nvchad.configs.lspconfig").defaults()
 
 local servers = {
   -- "html",
-  -- "cssls",
+  "cssls",
   "tailwindcss",
+  "intelephense",
+
+  -- "angularls",
+  "rust_analyzer",
   -- "biome",
   "ts_ls",
   "vue_ls",

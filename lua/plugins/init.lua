@@ -61,28 +61,41 @@ return {
   --   "github/copilot.vim",
   --   event = "BufEnter",
   -- },
-  {
-    "zbirenbaum/copilot.lua",
-    event = "InsertEnter",
-    config = function()
-      require "configs.copilot"
-    end,
-  },
+  -- {
+  --   "zbirenbaum/copilot.lua",
+  --   event = "InsertEnter",
+  --   config = function()
+  --     require "configs.copilot"
+  --   end,
+  -- },
   -- {
   --   "Exafunction/windsurf.vim",
   --   event = "BufEnter",
   -- },
-  -- {
-  --   "nvim-flutter/flutter-tools.nvim",
-  --   dependencies = {
-  --     "nvim-lua/plenary.nvim",
-  --     "stevearc/dressing.nvim", -- optional for vim.ui.select
-  --   },
-  --   ft = "dart",
-  --   config = function()
-  --     require "configs.flutter-tools"
-  --   end,
-  -- },
+  {
+    "nvim-flutter/flutter-tools.nvim",
+    dependencies = {
+      "nvim-lua/plenary.nvim",
+      "stevearc/dressing.nvim", -- optional for vim.ui.select
+    },
+    ft = "dart",
+    config = function()
+      require "configs.flutter-tools"
+    end,
+  },
+  {
+    "supermaven-inc/supermaven-nvim",
+    event = "VeryLazy",
+    config = function()
+      require("supermaven-nvim").setup {
+        keymaps = {
+          accept_suggestion = "<C-j>",
+          clear_suggestion = "<C-]>",
+          accept_word = "<C-k>",
+        },
+      }
+    end,
+  },
   {
     "famiu/bufdelete.nvim",
     lazy = false,

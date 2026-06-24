@@ -11,6 +11,7 @@ local options = {
   formatters_by_ft = {
     lua = { "stylua" },
     dart = { "dart_format" },
+    astro = prettier,
     json = prettier,
     javascript = prettier,
     typescript = prettier,
