@@ -47,6 +47,7 @@ return {
   {
     "williamboman/mason.nvim",
     opts = {
+      package_manager = "pnpm",
       ensure_installed = {
         "lua-language-server",
         "prettier",

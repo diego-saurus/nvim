@@ -4,10 +4,11 @@ local servers = {
   -- "html",
   "cssls",
   "tailwindcss",
-  "intelephense",
+  -- "intelephense",
+  "oxlint",
 
   -- "angularls",
-  "rust_analyzer",
+  -- "rust_analyzer",
   -- "biome",
   "ts_ls",
   "vue_ls",
